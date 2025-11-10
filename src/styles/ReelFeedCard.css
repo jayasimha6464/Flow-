@@ -1,0 +1,41 @@
+.reel-feed-card {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.reel-tile {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 8px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+  transition: transform 0.15s ease-out, box-shadow 0.15s ease-out;
+}
+
+.reel-feed-card:active .reel-tile {
+  transform: scale(0.95);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.tile-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #666;
+  font-size: 0.875rem;
+  background: linear-gradient(135deg, #222 0%, #1a1a1a 100%);
+}
+
+@media (max-width: 480px) {
+  .reel-tile {
+    border-radius: 6px;
+  }
+}
